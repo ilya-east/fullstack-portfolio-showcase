@@ -13,5 +13,4 @@ The included projects use mock adapters or reduced public excerpts where the
 production implementation contains sensitive business logic.
 
 If you find a secret or private data in this repository, please contact:
-`hello@ilyamakeev.online`.
-
+`makeeff.ilya1999@gmail.com`.
