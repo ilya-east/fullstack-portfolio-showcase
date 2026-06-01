@@ -1,0 +1,39 @@
+version: 1
+name: ou_chat_quality_matrix_draft
+criteria:
+  - id: start_initiation
+    name: Старт и инициация
+    weight: 10
+  - id: incident_passport
+    name: Паспорт аварии
+    weight: 12
+  - id: roles_management
+    name: Роли и управление
+    weight: 8
+  - id: planning
+    name: Планирование
+    weight: 12
+  - id: plan_execution
+    name: Исполнение плана
+    weight: 10
+  - id: update_cadence
+    name: Регулярность апдейтов
+    weight: 12
+  - id: update_quality
+    name: Качество апдейтов
+    weight: 10
+  - id: decisions_escalations
+    name: Решения и эскалации
+    weight: 8
+  - id: response_speed
+    name: Реакция на запросы
+    weight: 8
+  - id: participants_focus
+    name: Управление участниками и фокус
+    weight: 5
+  - id: info_hygiene
+    name: Инфогигиена
+    weight: 3
+  - id: completion
+    name: Завершение
+    weight: 10
